@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mockup — Ngừng sử dụng phòng họp</title>
+    <style>
+      :root {
+        --primary: #b3121b;
+        --border: #e2e4e9;
+        --text: #1f2328;
+        --muted: #59636e;
+        --bg: #f6f8fa;
+      }
+      * { box-sizing: border-box; }
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        margin: 0;
+        padding: 28px;
+        background: var(--bg);
+        color: var(--text);
+      }
+      .app-container { max-width: 860px; margin: 0 auto; }
+      .mockup-banner {
+        display: inline-block;
+        background: #fdf2f2;
+        color: var(--primary);
+        border: 1px solid #f4c2c5;
+        border-radius: 999px;
+        padding: 4px 12px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        margin-bottom: 14px;
+      }
+      .app-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 18px;
+      }
+      .app-header h1 { margin: 0; font-size: 1.5rem; }
+      .app-nav { display: flex; gap: 8px; }
+      .nav-btn {
+        background: #fff;
+        color: var(--text);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 14px;
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+      .nav-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+      .subtitle { margin: 0 0 16px; color: var(--muted); font-size: 0.95rem; }
+      .room-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin-bottom: 28px;
+      }
+      .room-card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 14px;
+      }
+      .room-card-retired {
+        background: #fafbfc;
+        border: 1px dashed #d0d7de;
+      }
+      .room-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+      .room-name { margin: 0 0 6px; font-size: 1.05rem; }
+      .room-capacity { margin: 0; color: var(--muted); font-size: 0.9rem; }
+      .actions { display: flex; flex-direction: column; gap: 8px; }
+      .actions-row { display: flex; gap: 8px; }
+      .btn {
+        border-radius: 8px;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        text-align: center;
+        border: 1px solid transparent;
+      }
+      .btn-primary { background: var(--primary); color: #fff; }
+      .btn-secondary { background: #fff; color: var(--text); border-color: var(--border); }
+      .confirm-box {
+        background: #fdf2f2;
+        border: 1px solid #f4c2c5;
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-size: 0.84rem;
+        line-height: 1.45;
+      }
+      .confirm-box p { margin: 0 0 10px; color: var(--text); }
+      .section-title { margin: 0 0 12px; font-size: 1.1rem; color: var(--muted); }
+      .badge-retired {
+        background: #f0f2f5;
+        color: var(--muted);
+        border: 1px solid #d0d7de;
+        border-radius: 999px;
+        padding: 3px 10px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      .retired-time { margin: 6px 0 0; font-size: 0.82rem; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main class="app-container">
+      <span class="mockup-banner">Thiết kế màn hình — Ngừng sử dụng phòng (không mất lịch sử)</span>
+      <header class="app-header">
+        <h1>Phòng họp</h1>
+        <nav class="app-nav">
+          <span class="nav-btn">Tổng quan</span>
+          <span class="nav-btn active">Phòng họp</span>
+          <span class="nav-btn">Đặt phòng</span>
+          <span class="nav-btn">Lịch của tôi</span>
+        </nav>
+      </header>
+
+      <p class="subtitle">Chọn phòng họp phù hợp hoặc quản lý trạng thái sử dụng phòng</p>
+
+      <div class="room-grid">
+        <article class="room-card">
+          <div>
+            <h2 class="room-name">Phòng Sen</h2>
+            <p class="room-capacity">Sức chứa: 6 người</p>
+          </div>
+          <div class="actions">
+            <span class="btn btn-primary">Đặt phòng này</span>
+            <span class="btn btn-secondary">Ngừng sử dụng</span>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div>
+            <h2 class="room-name">Phòng Trúc</h2>
+            <p class="room-capacity">Sức chứa: 10 người</p>
+          </div>
+          <div class="actions">
+            <span class="btn btn-primary">Đặt phòng này</span>
+            <span class="btn btn-secondary">Ngừng sử dụng</span>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div>
+            <h2 class="room-name">Phòng Mai</h2>
+            <p class="room-capacity">Sức chứa: 20 người</p>
+          </div>
+          <div class="confirm-box">
+            <p>Phòng sẽ không thể đặt mới nữa. Toàn bộ lịch sử đặt phòng vẫn được giữ nguyên cho kế toán tra cứu.</p>
+            <div class="actions-row">
+              <span class="btn btn-primary" style="flex:1">Chắc chắn ngừng dùng</span>
+              <span class="btn btn-secondary">Giữ lại</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <section>
+        <h2 class="section-title">Phòng đã ngừng sử dụng</h2>
+        <div class="room-grid">
+          <article class="room-card room-card-retired">
+            <div>
+              <div class="room-header">
+                <h3 class="room-name" style="margin:0">Phòng Đào (ví dụ)</h3>
+                <span class="badge-retired">Đã ngừng sử dụng</span>
+              </div>
+              <p class="room-capacity" style="margin-top:8px">Sức chứa: 8 người</p>
+              <p class="retired-time">Ngừng dùng lúc 14:30 11/12/2026</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
